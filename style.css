@@ -1,0 +1,29 @@
+body{
+    font-style: normal;
+    font-size: medium;
+    background-color: rgb(252, 254, 255);
+     display: flex;
+     justify-content: center
+
+}
+table {
+    text-align: center;
+    background-color:rgb(18, 16, 14);
+    border-collapse: collapse;
+    border:#444;
+
+}
+th{
+    width: 120px;
+    height: 60px;
+    font-size: 20px;
+    color: white;
+    background-color:grey;
+    border: 1px solid #444;
+}
+td{
+    width: 120px;
+    height: 60px;
+    font-size: 20px;
+    background-color:#E3FDFD;
+}
